@@ -14,6 +14,7 @@ conditions.
 | Enzyme | Type / source | Proofreading | Fidelity (errors/base/doubling) | Product ends | Working temp. | Typical applications |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Taq** | DNA polymerase, *Thermus aquaticus* (family A) | No (has 5'→3' exonuclease instead) | ~1.5 × 10⁻⁴ | 3'-A overhang | Extension 72 °C | Routine PCR, colony screening, TA cloning (the A-overhang fits T-vector overhangs, e.g. pGEM-T Easy), TaqMan qPCR via its 5' nuclease activity. |
+| **Platinum Taq (DNA-free)** | Hot-start DNA polymerase (Invitrogen/Thermo Fisher): recombinant Taq blocked by a thermolabile antibody until the first denaturation | No (5'→3' exonuclease present, like Taq) | Same as Taq (1×) | 3'-A overhang | Extension 72 °C; assemble at room temperature | High-purity Taq for sensitive detection: certified ≤0.01 copy of bacterial genomic DNA per enzyme unit, made in a closed single-use system. Crucial for antibiotic-resistance qPCR — see below. |
 | **Pfu** | DNA polymerase, *Pyrococcus furiosus* (family B) | Yes | ~5.1 × 10⁻⁶ | Blunt | Extension 72-75 °C | High-fidelity cloning and site-directed mutagenesis; slower than modern fusion enzymes (~2 min/kb). |
 | **Phusion** | Engineered fusion: *Pyrococcus*-like polymerase + Sso7d DNA-binding domain | Yes | ~3.9 × 10⁻⁶ (~50× Taq) | Blunt | Extension 72 °C, denature 98 °C | Fast high-fidelity PCR, GC-rich and long templates, NGS library prep. Needs higher primer annealing temperatures than Taq. |
 | **Q5** | Engineered fusion polymerase + Sso7d domain (NEB) | Yes | ~5.3 × 10⁻⁷ (~280× Taq, highest in the comparison) | Blunt | Extension 72 °C, denature 98 °C | Sequence-critical cloning, mutagenesis, NGS; long amplicons (up to ~20 kb plasmid, ~10 kb genomic). |
@@ -23,6 +24,39 @@ conditions.
 | **M-MLV reverse transcriptase** | RNA-dependent DNA polymerase, Moloney murine leukaemia virus | No | ~10⁻⁵ (no proofreading) | cDNA, ends vary | 37-42 °C (engineered versions up to ~50-55 °C) | First step of RT-PCR and RT-qPCR: converts RNA to cDNA. Engineered RNase H-minus versions give longer cDNA (up to ~7-10 kb). |
 | **T7 RNA polymerase** | DNA-dependent RNA polymerase, bacteriophage T7 | No | ~10⁻⁴-10⁻⁵ per base, diluted over many transcripts | RNA transcript | 37 °C | In vitro transcription from a T7 promoter: mRNA production, riboprobes, CRISPR guide RNA. Extremely promoter-specific and processive. |
 | **SP6 RNA polymerase** | DNA-dependent RNA polymerase, bacteriophage SP6 | No | Similar to T7 | RNA transcript | 37 °C | In vitro transcription from an SP6 promoter; often paired with T7 on opposite sides of a cloning site (e.g. pGEM-T Easy) to transcribe either strand. |
+
+## Why purity matters: Platinum Taq and antibiotic-resistance genes
+
+Recombinant Taq is produced in *E. coli*, usually from an expression
+plasmid carrying the **blaTEM-1** beta-lactamase gene as selection marker.
+Trace host and plasmid DNA can survive purification, and commercial Taq
+preparations have repeatedly been shown to contain bacterial DNA — in one
+documented case, the blaTEM-1 sequence itself, which made no-template
+controls test positive in a PCR for beta-lactamase (ESBL) genes. For an
+assay whose whole purpose is detecting antibiotic-resistance genes, the
+enzyme preparation can therefore create the very signal it is meant to
+measure: a false positive, or a raised background that masks low-copy
+targets.
+
+That is why high-purity, "DNA-free" polymerases such as **Platinum Taq
+DNA Polymerase, DNA-free** exist: manufactured in a closed single-use
+system with stringent QC, certified at ≤0.01 copy of bacterial genomic
+DNA per enzyme unit, so no-template controls stay negative. The antibody
+hot start adds specificity on top. Practical rules for resistance-gene
+qPCR:
+
+- Always run no-template controls; a late signal there points to reagent
+  contamination, not to the sample.
+- Prefer DNA-free certified enzyme and reagents when the target is a
+  resistance gene commonly carried by expression hosts (blaTEM, blaSHV,
+  aminoglycoside markers).
+- If contamination is suspected, switching polymerase brand/lot is a
+  valid diagnostic step: contamination levels differ strongly between
+  manufacturers.
+
+Sources: [Platinum Taq DNA-free product data](https://www.thermofisher.com/order/catalog/product/kr/en/15966005),
+[blaTEM-1 DNA in commercial Taq polymerase](https://pmc.ncbi.nlm.nih.gov/articles/PMC540183/),
+[plasmid DNA contaminant in molecular reagents](https://www.nature.com/articles/s41598-019-38733-1).
 
 ## Choosing a polymerase
 

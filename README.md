@@ -13,7 +13,8 @@ practical notes.
 
 ## 2. [Polymerase enzymes](polymerase-enzymes/) — *polymerase-enzymen*
 
-Ten polymerases that build new DNA or RNA strands: Taq, Pfu, Phusion, Q5,
+Eleven polymerases that build new DNA or RNA strands: Taq, Platinum Taq
+(DNA-free), Pfu, Phusion, Q5,
 KOD, Deep Vent, Klenow fragment, M-MLV reverse transcriptase, T7 RNA
 polymerase and SP6 RNA polymerase — with source, proofreading activity,
 fidelity, product ends, working temperature and typical applications.
