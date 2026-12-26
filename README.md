@@ -1,3 +1,5 @@
+![Multiplex qPCR fluorescence channels](assets/banner.webp)
+
 # Enzymes
 
 A small reference atlas of laboratory enzymes, collected by Jimmy Huygen,
