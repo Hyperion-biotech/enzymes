@@ -1,7 +1,7 @@
 # Enzymes
 
 A small reference atlas of laboratory enzymes, collected by Jimmy Huygen,
-in two families:
+in three families:
 
 ## 1. [Restriction enzymes](restriction-enzymes/) — *knipenzymen*
 
@@ -17,6 +17,14 @@ Ten polymerases that build new DNA or RNA strands: Taq, Pfu, Phusion, Q5,
 KOD, Deep Vent, Klenow fragment, M-MLV reverse transcriptase, T7 RNA
 polymerase and SP6 RNA polymerase — with source, proofreading activity,
 fidelity, product ends, working temperature and typical applications.
+
+## 3. [Signal / fluorescence enzymes](signal-fluorescence-enzymes/) — *signaal/fluorescentie*
+
+Sixteen signal molecules for qPCR and beyond: DNA-binding dyes (SYBR
+Green I, EvaGreen), reporter fluorophores (FAM, HEX, VIC, Cy3, TAMRA, ROX,
+Texas Red, Cy5), quenchers (BHQ-1, BHQ-2, MGB) and the fluorescent/light
+reporters EGFP, mCherry and firefly luciferase — with excitation/emission,
+function and links.
 
 ## How to use this atlas
 
