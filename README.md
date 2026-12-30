@@ -2,8 +2,7 @@
 
 # Enzymes
 
-A small reference atlas of laboratory enzymes, collected by Jimmy Huygen,
-in three families:
+A small reference atlas of laboratory enzymes, in three families:
 
 ## 1. [Restriction enzymes](restriction-enzymes/) — *knipenzymen*
 
